@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:nectar_application/core/utils/colors.dart';
 import 'package:nectar_application/features/splash/splash_screen.dart';
 
